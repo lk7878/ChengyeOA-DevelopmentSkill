@@ -1,0 +1,24 @@
+{
+  "run_id": "sample-case-review-001",
+  "environment": "isolated",
+  "authorization_reference": "本示例仅供隔离环境演练；执行前替换为实际任务授权记录",
+  "protected": [
+    {"kind": "case", "id": "existing-case-protected"}
+  ],
+  "objects": [
+    {
+      "kind": "customer", "id": "sample-customer-created",
+      "run_id": "sample-case-review-001", "environment": "isolated",
+      "created_by_run": true, "expected_version": 1,
+      "evidence": "隔离创建响应中的ID；执行前替换为真实证据",
+      "action": "delete", "depends_on": []
+    },
+    {
+      "kind": "case", "id": "sample-case-created",
+      "run_id": "sample-case-review-001", "environment": "isolated",
+      "created_by_run": true, "expected_version": 2,
+      "evidence": "隔离创建及提交响应中的ID；执行前替换为真实证据",
+      "action": "delete", "depends_on": ["customer:sample-customer-created"]
+    }
+  ]
+}

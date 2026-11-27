@@ -1,0 +1,303 @@
+{
+  "captured": "2026-11-27",
+  "scope": "代码路径与历史提交存在性已验证；未重新执行源项目全套测试；不是线上版本证明",
+  "baselines": {
+    "oa": {
+      "commit": "7148511a1758cebf990e86202414b208e15033d5",
+      "tree": "02e1eb3ba0857c792a862a9b529cf0902e3becaa"
+    },
+    "smart": {
+      "commit": "30416865dc166b2a8a28c1897c5a9e483da3b6d5",
+      "tree": "516856fd4d8392c580616c391b816242654a9d49"
+    }
+  },
+  "evidence": [
+    {
+      "repository": "oa",
+      "commit": "15de423409416ea4915324d2882b094edca359b6",
+      "topic": "表编辑授权和后台刷新",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/authorization/authorization-service.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "8c3a9dc7edd651f81ec7fe4e3240a05dfd79c19c",
+      "topic": "主办关系与本人数据范围",
+      "path": "LayerManage/law-firm-system/apps/server/app/domain/authorization/data-scope-policy.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "29c66c8cc1367e58e9b79a58baf8c730e36ae2d3",
+      "topic": "单合同只读授权入口",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/authorization/user-grant-service.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "da32e6e9bd590f45254dc7d90c80540b53ce6c7a",
+      "topic": "当前有效角色",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/authorization/effective-user-role.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "31cb1c5e8ea3500cb4acd6852f0b00d5a07ca6cd",
+      "topic": "负责人团队范围",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/master-data/professional-team-service.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "e62994a81a21e5c8ba942abadc821008d6569bad",
+      "topic": "案件内联建客户",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/case/registration-service.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "05cba089c1336a2a212db2c85d356362a942a7c9",
+      "topic": "案件来源字典",
+      "path": "LayerManage/law-firm-system/apps/server/test/case/case-sources.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "5c38d39ada54b08c134638a4cc1b6b9ade6e4c60",
+      "topic": "登记受理及盖章",
+      "path": "LayerManage/law-firm-system/apps/server/test/case/registration.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "5c38d39ada54b08c134638a4cc1b6b9ade6e4c60",
+      "topic": "九类编号并发与事务回滚",
+      "path": "LayerManage/law-firm-system/apps/server/test/case/registration-number.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "b08f2ed162f281461fa374c6a0f491a2b9233b0b",
+      "topic": "团队个人结算与唯一主单",
+      "path": "LayerManage/law-firm-system/apps/server/test/performance/case-settlement.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "560eced82c133bc40709fe5d9d86200d61cb3bba",
+      "topic": "补差和退回保留原调整",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/performance/settlement-remainder.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "b6acee9a0c3f4f04711e9c54da774c69dc98e50e",
+      "topic": "收款合同显示搜索和保存",
+      "path": "LayerManage/law-firm-system/apps/server/test/contract/payment-contract-choices.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "0559c3c9598a41dd73e17561e47a8cc733e0238b",
+      "topic": "售后派生退费待办",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/collaboration/lifecycle-worksheet.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "0559c3c9598a41dd73e17561e47a8cc733e0238b",
+      "topic": "售后退费回归断言",
+      "path": "LayerManage/law-firm-system/apps/server/test/collaboration/lifecycle-worksheet.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "e7c1fcf83758d6c18380f44652e503d9bb0816bf",
+      "topic": "字段生命周期依赖保护",
+      "path": "LayerManage/law-firm-system/apps/server/test/collaboration/field-management.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "5dbc52fcd46805358cab80359d49aa8f569ee97b",
+      "topic": "审批关联标签和快照",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/approval/approval-instance-service.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "b3705c3848e7da47e1055c078ff07ca5c0b0b776",
+      "topic": "子目录独立共享及撤权",
+      "path": "LayerManage/law-firm-system/apps/server/test/collaboration/personal-file-sharing.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "de9a4bd7b3cd5dc4afd097c67e98908cd022b36f",
+      "topic": "接收方退出共享",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/collaboration/personal-file-access.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "178a42f06ea844f876e2623cf660f55d49293080",
+      "topic": "收到分享的来源",
+      "path": "LayerManage/law-firm-system/apps/server/test/collaboration/personal-file-sharing.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "d5b0694837cee09bc37612a131afa52ade2beca6",
+      "topic": "所有者整理与分享影响",
+      "path": "LayerManage/law-firm-system/apps/server/test/collaboration/personal-file-organization.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "10360c93e02b5092417daa4baa2ff26618696c4f",
+      "topic": "文件夹软删恢复",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/collaboration/personal-files.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "e35b8f45db5534f69a2b286257df2c8e94ef7c76",
+      "topic": "文件夹压缩下载",
+      "path": "LayerManage/law-firm-system/apps/server/app/application/collaboration/personal-file-transfer.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "bba29f6460d96c7a2f0586c1c45c0f7265722386",
+      "topic": "个人存储和组织筛选分离",
+      "path": "LayerManage/law-firm-system/apps/server/test/collaboration/storage-management.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "ffb261fbea438140d135f30b50ffbd6e041b1e71",
+      "topic": "常见格式受控预览",
+      "path": "LayerManage/law-firm-system/apps/server/test/collaboration/file-preview.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "eed794567743beea3bbe5823047e98aa9950803a",
+      "topic": "虚拟表可用高度",
+      "path": "LayerManage/law-firm-system/apps/web/src/features/workspaces",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "3f6f0daa02cc1f1492fbf86a3c84b5b75124529a",
+      "topic": "统一可拖动弹窗",
+      "path": "LayerManage/law-firm-system/apps/web/src",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "adeed39dff8971e1de0ed9d5252496f3e7c00ba8",
+      "topic": "组织首页和内容发布",
+      "path": "LayerManage/law-firm-system/apps/server/test/portal/portal.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "7f7406abeefc69df8fce5e7e799a534f1ee4f99d",
+      "topic": "照片有界预取",
+      "path": "LayerManage/law-firm-system/apps/web/src/features/portal/photo-cache.test.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "oa",
+      "commit": "7649f87f5cf257149a18756308a249730a3e4e8b",
+      "topic": "解码后的照片显示",
+      "path": "LayerManage/law-firm-system/apps/web/src/features/portal/photo-cache.ts",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "30416865dc166b2a8a28c1897c5a9e483da3b6d5",
+      "topic": "最终界面整理",
+      "path": "case-service/package.json",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "d3b5bad0451daa6db41ccb793be302f9361e31f0",
+      "topic": "任务刷新与撤权",
+      "path": "case-service/src",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "d58e59e0f1c6cbeea88ab76fbe6b471714c3377f",
+      "topic": "授权草稿核对保存",
+      "path": "case-service/test/business-presets.test.js",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "ce0af2a7657e9dc832f0420b8e40b1e9a12bf1c4",
+      "topic": "独立预设发布及任务快照",
+      "path": "case-service/src/business-presets.js",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "d58baaabf3b63b845626d09d0cd35aa2d3c3e5ca",
+      "topic": "连接轮换与本地策略",
+      "path": "case-service/test/model-connections.test.js",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "9382632f812964cf4f921f5a5e74a6962be5e0b7",
+      "topic": "人民币账单和范围授权",
+      "path": "case-service/test/billing.test.js",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "8a3ecaf8b42d934745a172fc41f4eca39683b5b0",
+      "topic": "知识发布状态及历史审核",
+      "path": "case-service/test/knowledge-publication.test.js",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "8c376b2711047df7473e203be813aff7903a4d2a",
+      "topic": "普通用户上传和浏览",
+      "path": "case-service/test/task-uploads.test.js",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "390868d4aa73ac4eafd8255325bdfbd18547fb15",
+      "topic": "材料识别进度取消与重试",
+      "path": "case-service/test/material-processing.test.js",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "d155ae10a129a67c338e4e29f70bb4cd34d7e8fa",
+      "topic": "隔离启动及环境凭证清除",
+      "path": "case-service/test/isolation.test.js",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "26066a47d00b4afc8b2180ea6ec52a7c3232c37d",
+      "topic": "指定成果文件同步OA",
+      "path": "case-service/src",
+      "evidence_kind": "source-or-test-path-and-history"
+    },
+    {
+      "repository": "smart",
+      "commit": "4dfe949b896cd8478147a6b99ad5a9bcdf2b5899",
+      "topic": "撤回托管对话重设计",
+      "path": "case-service/package.json",
+      "evidence_kind": "source-or-test-path-and-history"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChengyeOA-DevelopSkill"
+  short_description: "沉淀律所 OA 与智慧办案的开发、权限、验证和交付经验，支持跨组织复用"
+  default_prompt: "使用 $chengyeoa-develop-skill，根据当前项目代码和组织规则，设计、实施并验证本次律所系统改进。"
